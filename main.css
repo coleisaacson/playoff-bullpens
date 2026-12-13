@@ -1,0 +1,72 @@
+/* TEMPLATE 1: A single column. This file only handles LAYOUT.
+   You choose the colors and fonts (see the marked section at the bottom). */
+
+body {
+  margin: 0;
+}
+
+/* One centered column that shrinks on a phone */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Images shrink to fit the column */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Chart slots */
+.chart {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.caption {
+  margin-top: 0;
+}
+
+/* The gray box stands in for a chart. Delete the box, and this rule, once your chart is in. */
+.placeholder {
+  background-color: #EEEEEE;
+  border: 2px dashed #999999;
+  padding: 60px 16px;
+  text-align: center;
+}
+
+
+/* ---- YOUR COLORS AND FONTS ----
+   These starter values already work. CHANGE THEM to make the page yours: edit the value
+   after each colon (for example, change #222222 to another color), save, then refresh.
+   Leave the colons, the semicolons and the curly braces alone.
+   Then write your own rules at the very bottom of this file for the deck, byline,
+   captions and source line. Look at sites you like with Inspect for ideas. */
+
+body {
+  font-family: Georgia, serif;
+  color: #222222;
+  background-color: #FFFFFF;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  color: #222222;
+}
+
+a {
+  color: #0645AD;
+}
+.byline {
+  font-family: Arial;
+}
+.deck {
+  font-family: Arial;
+  font-weight: bold;
+}
+.caption {
+  font-family: Arial;
+}
+
+/* ---- WRITE YOUR OWN RULES BELOW THIS LINE ---- */
